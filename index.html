@@ -1,65 +1,80 @@
 <!DOCTYPE html>
-<html lang="en" data-astro-cid-j7pv25f6>
+<html lang="en">
 <head>
     <meta charset="utf-8">
-    <link rel="icon" type="image/svg+xml" href="/">
-    <meta name="viewport" content="width=device-width">
-    <meta name="generator" content="Astro v2.7.4">
-    <title>ELISA DI DATO</title>
-    <link rel="stylesheet" href="/_astro/index.6e773a6c.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Elisa Di Dato</title>
     <link rel="stylesheet" href="https://use.typekit.net/kon4snh.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:wght@400&display=swap">
     <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
         body {
-            font-family: "Mulish", sans-serif;
+            font-family: "verdigris-mvb-pro-big", serif;
             font-weight: 400;
             font-style: normal;
-            font-size: 12px;
-            color: #000;
-            padding: 20px;
+            font-size: 13px;
+            line-height: 1.2;
+            color: rgba(0, 0, 0, 0.85);
             background-color: #fff;
-            margin: 0;
             min-height: 100vh;
             box-sizing: border-box;
+            padding: 20px;
             display: flex;
-            flex-direction: column;
             justify-content: center;
             align-items: center;
             text-align: center;
-         
-            line-height: .5;
+            -webkit-font-smoothing: antialiased;
         }
 
-        p[data-astro-cid-j7pv25f6] {
-            margin-bottom: 10px;
-    
+        p {
+            margin: 0;
         }
 
-        .name[data-astro-cid-j7pv25f6] {
+        .group + .group {
+            margin-top: 1.2em;
+        }
+
+        .italic {
             font-family: "verdigris-mvb-pro-text", serif;
             font-style: italic;
-            font-weight: 400;
         }
 
-        a[data-astro-cid-j7pv25f6] {
-            color: #000;
+        .small-caps {
+            font-variant-caps: small-caps;
+            text-transform: lowercase;
+            margin-right: 0.4em;
+        }
+
+        a {
+            color: inherit;
             text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            text-underline-offset: 2px;
         }
     </style>
 </head>
-<body data-astro-cid-j7pv25f6>
-    <p class="name" data-astro-cid-j7pv25f6>Elisa Di Dato</p>
-    <p data-astro-cid-j7pv25f6>FREELANCE ART DIRECTOR AND GRAPHIC DESIGNER</p>
-    <p data-astro-cid-j7pv25f6>CURRENTLY AT: <a href="https://www.instagram.com/savvystudio/" target="_blank" rel="noopener" data-astro-cid-j7pv25f6>SAVVY STUDIO</a>, NYC</p>
-    <p data-astro-cid-j7pv25f6>FORMERLY: APARTAMENTO, MARNI, FRANK STUDIO</p>
-    <p data-astro-cid-j7pv25f6>PORTFOLIO UPON REQUEST</p>
-    <p data-astro-cid-j7pv25f6>
-        <a href="mailto:elisadidato@gmail.com" data-astro-cid-j7pv25f6>elisadidato@gmail.com</a>
-    </p>
-    <p data-astro-cid-j7pv25f6>
-        <a href="https://www.instagram.com/elisadidato/" target="_blank" rel="noopener" data-astro-cid-j7pv25f6>@elisadidato</a>
-    </p>
+<body>
+    <main>
+        <div class="group">
+            <p>Elisa Di Dato</p>
+            <p class="italic">Freelance Art Director &amp; Graphic Designer</p>
+        </div>
+
+        <div class="group">
+            <p><span class="small-caps">CURRENTLY</span><a href="https://www.instagram.com/savvystudio/" target="_blank" rel="noopener">Savvy Studio</a>, New York</p>
+            <p><span class="small-caps">PREVIOUSLY</span>Apartamento, Marni, Frank Studio</p>
+        </div>
+
+        <div class="group">
+            <p><span class="italic">Portfolio upon Request</span> &nbsp;—&nbsp; <a href="mailto:elisadidato@gmail.com">elisadidato@gmail.com</a></p>
+            <p><a href="https://www.instagram.com/elisadidato/" target="_blank" rel="noopener">@elisadidato</a></p>
+        </div>
+    </main>
 </body>
 </html>
